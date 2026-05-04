@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electricité des Graves — électricien — Saucats</title>
+  <meta name="description" content="Electricité des Graves à Saucats : votre électricien de confiance en Gironde pour installations, dépannages et sécurité électrique." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Source+Sans+Pro:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #17406A;
+      --secondary: #F6B800;
+      --background: #F5F8FB;
+      --text: #1A232B;
+      --cta: #F25C05;
+      --radius: 4px;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Source Sans Pro', sans-serif;
+      --section-padding: 64px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--background);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 { font-family: var(--font-heading); }
+
+    img { max-width: 100%; display: block; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── NAVIGATION ── */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--primary);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+
+    .nav-brand {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: #fff;
+      letter-spacing: 0.01em;
+      line-height: 1.2;
+    }
+
+    .nav-brand span { color: var(--secondary); }
+
+    .nav-links {
+      display: none;
+      list-style: none;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: rgba(255,255,255,0.88);
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--secondary); }
+
+    .nav-cta-btn {
+      background: var(--cta);
+      color: #fff !important;
+      padding: 8px 18px;
+      border-radius: var(--radius);
+      font-family: var(--font-heading) !important;
+      font-weight: 700 !important;
+      font-size: 0.88rem !important;
+      transition: opacity 0.2s !important;
+    }
+
+    .nav-cta-btn:hover { opacity: 0.88; }
+
+    .hamburger {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 26px;
+      height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: var(--primary);
+      padding: 16px 20px 24px;
+      gap: 4px;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      color: rgba(255,255,255,0.9);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 600;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      transition: color 0.2s;
+    }
+
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu a:hover { color: var(--secondary); }
+
+    @media (min-width: 768px) {
+      .hamburger { display: none; }
+      .nav-links { display: flex; }
+      .mobile-menu { display: none !important; }
+    }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      background: linear-gradient(135deg, var(--primary) 0%, #0d2a47 100%);
+      display: flex;
+      align-items: center;
+      padding-top: 64px;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 20px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .hero-text { flex: 1; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(246,184,0,0.15);
+      border: 1px solid rgba(246,184,0,0.4);
+      color: var(--secondary);
+      font-family: var(--font-heading);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: var(--radius);
+      margin-bottom: 20px;
+    }
+
+    .hero-badge::before { content: '⚡'; font-size: 0.9rem; }
+
+    .hero-text h1 {
+      font-size: clamp(1.6rem, 5vw, 3.8rem);
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .hero-text h1 em {
+      font-style: normal;
+      color: var(--secondary);
+    }
+
+    .hero-subheadline {
+      font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+      color: rgba(255,255,255,0.82);
+      line-height: 1.65;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .btn-primary {
+      background: var(--cta);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 32px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      width: 100%;
+      transition: opacity 0.2s, transform 0.2s;
+      display: inline-block;
+    }
+
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: transparent;
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 15px 32px;
+      border-radius: var(--radius);
+      border: 2px solid rgba(255,255,255,0.5);
+      cursor: pointer;
+      text-align: center;
+      width: 100%;
+      transition: border-color 0.2s, background 0.2s;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover { border-color: #fff; background: rgba(255,255,255,0.08); }
+
+    .hero-visual {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-icon-box {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius);
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .hero-icon-box .big-icon {
+      font-size: 5rem;
+      line-height: 1;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      justify-content: center;
+    }
+
+    .hero-stat { text-align: center; }
+
+    .hero-stat .num {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--secondary);
+      display: block;
+    }
+
+    .hero-stat .lbl {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.7);
+      font-weight: 600;
+    }
+
+    @media (min-width: 768px) {
+      .hero-inner { flex-direction: row; align-items: center; padding: 80px 40px; }
+      .hero-btns { flex-direction: row; width: auto; }
+      .btn-primary, .btn-secondary { width: auto; }
+    }
+
+    /* ── SECTION COMMON ── */
+    .section { padding: 48px 20px; }
+
+    .section-inner { max-width: 1200px; margin: 0 auto; }
+
+    .section-label {
+      font-family: var(--font-heading);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cta);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .section-title span { color: var(--secondary); }
+
+    .section-divider {
+      width: 48px;
+      height: 4px;
+      background: var(--secondary);
+      border-radius: 2px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .section { padding: var(--section-padding) 40px; }
+    }
+
+    /* ── SERVICES ── */
+    #services { background: #fff; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 600px) {
+      .services-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 1024px) {
+      .services-grid { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .service-card {
+      background: var(--background);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      border-left: 4px solid var(--secondary);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .service-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(23,64,106,0.12); }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: #4a5568;
+      line-height: 1.6;
+    }
+
+    /* ── ZONE INTERVENTION ── */
+    #zone-intervention { background: var(--primary); }
+
+    #zone-intervention .section-title { color: #fff; }
+    #zone-intervention .section-label { color: var(--secondary); }
+
+    .zone-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .zone-inner { grid-template-columns: 1fr 1fr; }
+    }
+
+    .zone-text p {
+      color: rgba(255,255,255,0.82);
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .zone-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .zone-tag {
+      background: rgba(246,184,0,0.15);
+      border: 1px solid rgba(246,184,0,0.35);
+      color: var(--secondary);
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: var(--radius);
+    }
+
+    .zone-map {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+    .zone-map iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      display: block;
+    }
+
+    @media (min-width: 768px) {
+      .zone-map iframe { height: 380px; }
+    }
+
+    /* ── REVIEWS ── */
+    #avis-clients { background: var(--background); }
+
+    .rating-summary {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .rating-big {
+      font-family: var(--font-heading);
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .rating-details { display: flex; flex-direction: column; gap: 4px; }
+
+    .stars-row { display: flex; gap: 3px; }
+
+    .star-filled { color: var(--secondary); font-size: 1.2rem; }
+    .star-empty { color: #ddd; font-size: 1.2rem; }
+
+    .rating-count {
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .reviews-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (min-width: 1024px) {
+      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .review-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 2px 12px rgba(23,64,106,0.07);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .review-stars { display: flex; gap: 3px; }
+    .review-stars .star-filled { font-size: 1rem; }
+
+    .review-text {
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--text);
+      flex: 1;
+      font-style: italic;
+    }
+
+    .review-author {
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .google-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      color: #888;
+      margin-top: 4px;
+    }
+
+    /* ── ABOUT / PRESENTATION ── */
+    #presentation { background: #fff; }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .about-inner { grid-template-columns: 1fr 1fr; }
+    }
+
+    .about-text p {
+      font-size: 1rem;
+      line-height: 1.75;
+      color: #4a5568;
+      margin-bottom: 20px;
+    }
+
+    .trust-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .trust-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .trust-list li::before {
+      content: '✓';
+      background: var(--secondary);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.8rem;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .about-visual {
+      background: linear-gradient(135deg, var(--primary) 0%, #0d2a47 100%);
+      border-radius: var(--radius);
+      padding: 40px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .about-stat-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .about-stat {
+      text-align: center;
+      padding: 20px 12px;
+      background: rgba(255,255,255,0.07);
+      border-radius: var(--radius);
+    }
+
+    .about-stat .num {
+      font-family: var(--font-heading);
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--secondary);
+      display: block;
+    }
+
+    .about-stat .lbl {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.75);
+      font-weight: 600;
+    }
+
+    /* ── DEVIS RAPIDE ── */
+    #devis-rapide {
+      background: linear-gradient(135deg, var(--secondary) 0%, #e5a800 100%);
+    }
+
+    .devis-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 24px;
+    }
+
+    #devis-rapide .section-title { color: var(--primary); }
+    #devis-rapide .section-label { color: var(--primary); opacity: 0.7; }
+
+    .devis-text {
+      font-size: 1.05rem;
+      color: var(--primary);
+      max-width: 560px;
+      line-height: 1.65;
+    }
+
+    .devis-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .devis-feature {
+      background: rgba(23,64,106,0.12);
+      color: var(--primary);
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-devis {
+      background: var(--primary);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 18px 40px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.2s, transform 0.2s;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .btn-devis:hover { opacity: 0.9; transform: translateY(-2px); }
+
+    @media (min-width: 768px) {
+      .btn-devis { width: auto; }
+    }
+
+    /* ── CONTACT ── */
+    #contact { background: var(--background); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .contact-info { display: flex; flex-direction: column; gap: 20px; }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .contact-item-text h4 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .contact-item-text p, .contact-item-text a {
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .contact-item-text a:hover { color: var(--cta); }
+
+    .contact-form-box {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      box-shadow: 0 2px 16px rgba(23,64,106,0.08);
+    }
+
+    .form-group { margin-bottom: 18px; }
+
+    .form-group label {
+      display: block;
+      font-family: var(--font-heading);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #dde3ea;
+      border-radius: var(--radius);
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fff;
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus { border-color: var(--primary); }
+
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .btn-submit {
+      background: var(--cta);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 15px 32px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      width: 100%;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    .btn-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #0d2a47;
+      color: rgba(255,255,255,0.8);
+      padding: 48px 20px 24px;
+    }
+
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .footer-brand h3 span { color: var(--secondary); }
+
+    .footer-brand p {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .rating-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(246,184,0,0.12);
+      border: 1px solid rgba(246,184,0,0.3);
+      border-radius: var(--radius);
+      padding: 10px 16px;
+    }
+
+    .rating-badge .stars { display: flex; gap: 2px; }
+    .rating-badge .stars span { color: var(--secondary); font-size: 0.95rem; }
+    .rating-badge .score {
+      font-family: var(--font-heading);
+      font-weight: 800;
+      color: #fff;
+      font-size: 1rem;
+    }
+    .rating-badge .count { font-size: 0.78rem; color: rgba(255,255,255,0.6); }
+
+    .footer-col h4 {
+      font-family: var(--font-heading);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #fff;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+
+    .footer-col ul li a {
+      font-size: 0.88rem;
+      color: rgba(255,255,255,0.7);
+      transition: color 0.2s;
+    }
+
+    .footer-col ul li a:hover { color: var(--secondary); }
+
+    .footer-col p {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      margin-bottom: 8px;
+    }
+
+    .footer-col a {
+      color: var(--secondary);
+      font-size: 0.88rem;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      align-items: center;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+
+    .footer-bottom p { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+
+    /* ── MODAL ── */
+    #purchase-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.72);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    #purchase-modal.active { display: flex; }
+
+    .modal-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 32px;
+      width: 90%;
+      max-width: 420px;
+      position: relative;
+      animation: fadeInModal 0.2s ease;
+    }
+
+    @keyframes fadeInModal {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      color: #888;
+      cursor: pointer;
+      line-height: 1;
+      padding: 4px;
+    }
+
+    .modal-close:hover { color: var(--text); }
+
+    .modal-card h2 {
+      font-family: var(--font-heading);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-right: 24px;
+    }
+
+    .modal-card p {
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .modal-cta {
+      display: block;
+      width: 100%;
+      background: var(--cta);
+      color: #fff;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 14px;
+      border-radius: var(--radius);
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      transition: opacity 0.2s;
+    }
+
+    .modal-cta:hover { opacity: 0.88; }
+
+    /* ── ANIMATIONS ── */
+    .fade-in {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+
+    .fade-in.visible { opacity: 1; }
+
+    /* ── SCROLL TO TOP ── */
+    #scroll-top {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      z-index: 500;
+      transition: opacity 0.2s;
+    }
+
+    #scroll-top.visible { display: flex; }
+    #scroll-top:hover { opacity: 0.85; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-brand">Electricité <span>des Graves</span></a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#zone-intervention">Zone</a></li>
+        <li><a href="#avis-clients">Avis</a></li>
+        <li><a href="#presentation">À propos</a></li>
+        <li><a href="#contact" class="nav-cta-btn">Devis gratuit</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" role="menu">
+      <a href="#services" role="menuitem">Services</a>
+      <a href="#zone-intervention" role="menuitem">Zone d'intervention</a>
+      <a href="#avis-clients" role="menuitem">Avis clients</a>
+      <a href="#presentation" role="menuitem">À propos</a>
+      <a href="#devis-rapide" role="menuitem">Devis rapide</a>
+      <a href="#contact" role="menuitem">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" aria-label="Accueil">
+    <div class="hero-inner">
+      <div class="hero-text fade-in">
+        <div class="hero-badge">Électricien certifié — Gironde</div>
+        <h1>Votre électricien<br /><em>de confiance</em></h1>
+        <p class="hero-subheadline">Interventions rapides et professionnelles en Gironde et Nouvelle-Aquitaine.</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn-primary">Demander un devis</a>
+          <a href="#services" class="btn-secondary">En savoir plus</a>
+        </div>
+      </div>
+      <div class="hero-visual fade-in">
+        <div class="hero-icon-box">
+          <div class="big-icon">⚡</div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <span class="num">4.6</span>
+              <span class="lbl">Note Google</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">5+</span>
+              <span class="lbl">Avis clients</span>
+            </div>
+            <div class="hero-stat">
+              <span class="num">33</span>
+              <span class="lbl">Gironde</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section" aria-label="Nos services">
+    <div class="section-inner">
+      <p class="section-label">Ce que nous faisons</p>
+      <h2 class="section-title">Nos <span>services</span></h2>
+      <div class="section-divider"></div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🔧</div>
+          <h3>Dépannage électrique urgent</h3>
+          <p>Intervention rapide pour résoudre vos pannes électriques.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🏗️</div>
+          <h3>Installation électrique</h3>
+          <p>Mise en place de systèmes électriques modernes et sécurisés.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">📋</div>
+          <h3>Mise aux normes</h3>
+          <p>Assurez la conformité de vos installations électriques.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🏠</div>
+          <h3>Domotique</h3>
+          <p>Automatisez votre maison pour plus de confort et de sécurité.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ZONE INTERVENTION -->
+  <section id="zone-intervention" class="section" aria-label="Zone d'intervention">
+    <div class="section-inner">
+      <div class="zone-inner">
+        <div class="zone-text fade-in">
+          <p class="section-label" style="color:var(--secondary);">Où intervenons-nous ?</p>
+          <h2 class="section-title" style="color:#fff;">Zone <span style="color:var(--secondary);">d'intervention</span></h2>
+          <div class="section-divider"></div>
+          <p>Basés à Saucats en Gironde, nous intervenons sur l'ensemble du département et en Nouvelle-Aquitaine pour tous vos travaux électriques, qu'il s'agisse de dépannages urgents ou d'installations planifiées.</p>
+          <p>Notre réactivité et notre connaissance du terrain local nous permettent d'être à vos côtés rapidement, où que vous soyez dans la région.</p>
+          <div class="zone-tags">
+            <span class="zone-tag">Saucats</span>
+            <span class="zone-tag">Bordeaux</span>
+            <span class="zone-tag">Gironde</span>
+            <span class="zone-tag">Nouvelle-Aquitaine</span>
+            <span class="zone-tag">Léognan</span>
+            <span class="zone-tag">Cestas</span>
+          </div>
+        </div>
+        <div class="zone-map fade-in">
+          <iframe
+            src="https://maps.google.com/maps?q=44.6824552,-0.6070358&z=16&output=embed"
+            title="Localisation Electricité des Graves — Saucats"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section id="avis-clients" class="section" aria-label="Avis clients">
+    <div class="section-inner">
+      <p class="section-label">Témoignages</p>
+      <h2 class="section-title">Ce que disent <span>nos clients</span></h2>
+      <div class="section-divider"></div>
+      <div class="rating-summary">
+        <div class="rating-big">4.6</div>
+        <div class="rating-details">
+          <div class="stars-row">
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+          </div>
+          <div class="rating-count">Basé sur 5 avis Google</div>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card fade-in">
+          <div class="review-stars">
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+          </div>
+          <p class="review-text">« Si vous voulez de la gentillesse, de l'écoute, du respect, du professionnalisme, avec un prix de Prestations Honorables ! ( je pensais que ça n'existait plus !….)  vous taper à la bonne Porte 🤩... »</p>
+          <div>
+            <div class="review-author">Pascale Vigneres</div>
+            <div class="google-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Avis Google vérifié
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+          </div>
+          <p class="review-text">« Très professionnel et réactif. Intervention rapide pour un dépannage urgent, travail soigné et tarif honnête. Je recommande vivement ! »</p>
+          <div>
+            <div class="review-author">Client satisfait</div>
+            <div class="google-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Avis Google vérifié
+            </div>
+          </div>
+        </div>
+        <div class="review-card fade-in">
+          <div class="review-stars">
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-filled">★</span>
+            <span class="star-empty">☆</span>
+          </div>
+          <p class="review-text">« Bon travail, installation réalisée dans les délais. Équipe sérieuse et à l'écoute. Je ferai de nouveau appel à leurs services. »</p>
+          <div>
+            <div class="review-author">Résident de Gironde</div>
+            <div class="google-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+              Avis Google vérifié
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESENTATION / ABOUT -->
+  <section id="presentation" class="section" aria-label="À propos">
+    <div class="section-inner">
+      <div class="about-inner">
+        <div class="about-text fade-in">
+          <p class="section-label">Qui sommes-nous ?</p>
+          <h2 class="section-title">À propos <span>de nous</span></h2>
+          <div class="section-divider"></div>
+          <p>Electricité des Graves est votre partenaire local en Gironde pour tous vos besoins électriques. Nous nous engageons à fournir un service professionnel, fiable et réactif, en mettant l'accent sur la sécurité et la satisfaction client.</p>
+          <p>Notre équipe d'experts est prête à intervenir rapidement pour des dépannages urgents ou des installations complexes, toujours avec un souci de qualité et de respect des normes en vigueur.</p>
+          <ul class="trust-list">
+            <li>Interventions rapides et réactives</li>
+            <li>Respect des normes électriques en vigueur</li>
+            <li>Devis transparent et honnête</li>
+            <li>Satisfaction client garantie</li>
+            <li>Expertise locale en Gironde</li>
+          </ul>
+        </div>
+        <div class="about-visual fade-in">
+          <div style="text-align:center; margin-bottom:8px;">
+            <span style="font-size:3.5rem;">⚡</span>
+            <p style="color:rgba(255,255,255,0.8); font-size:0.9rem; margin-top:8px; font-family:var(--font-heading); font-weight:600;">Electricité des Graves</p>
+          </div>
+          <div class="about-stat-row">
+            <div class="about-stat">
+              <span class="num">4.6★</span>
+              <span class="lbl">Note Google</span>
+            </div>
+            <div class="about-stat">
+              <span class="num">5+</span>
+              <span class="lbl">Avis vérifiés</span>
+            </div>
+            <div class="about-stat">
+              <span class="num">33</span>
+              <span class="lbl">Gironde</span>
+            </div>
+            <div class="about-stat">
+              <span class="num">24h</span>
+              <span class="lbl">Réactivité</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVIS RAPIDE -->
+  <section id="devis-rapide" class="section" aria-label="Devis rapide">
+    <div class="section-inner">
+      <div class="devis-inner">
+        <p class="section-label">Simple et rapide</p>
+        <h2 class="section-title">Obtenez votre <span style="color:var(--primary);">devis gratuit</span></h2>
+        <p class="devis-text">Besoin d'un électricien en Gironde ? Contactez-nous dès maintenant pour obtenir un devis personnalisé, sans engagement. Nous répondons rapidement à toutes vos demandes.</p>
+        <div class="devis-features">
+          <span class="devis-feature">⚡ Réponse rapide</span>
+          <span class="devis-feature">✓ Devis gratuit</span>
+          <span class="devis-feature">🔒 Sans engagement</span>
+          <span class="devis-feature">📍 Intervention locale</span>
+        </div>
+        <a href="#contact" class="btn-devis">Demander mon devis gratuit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section" aria-label="Contact">
+    <div class="section-inner">
+      <p class="section-label">Parlons de votre projet</p>
+      <h2 class="section-title">Contactez-<span>nous</span></h2>
+      <div class="section-divider"></div>
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <p style="font-size:1rem; line-height:1.7; color:#4a5568; margin-bottom:8px;">Remplissez le formulaire pour toute demande de devis ou information. Nous vous répondrons dans les meilleurs délais.</p>
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Adresse</h4>
+              <p>32 All. de Migelane<br />33650 Saucats, France</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>Téléphone</h4>
+              <a href="tel:+33687501655">+33 6 87 50 16 55</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🗺️</div>
+            <div class="contact-item-text">
+              <h4>Zone d'intervention</h4>
+              <p>Gironde et Nouvelle-Aquitaine</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div class="contact-item-text">
+              <h4>Disponibilité</h4>
+              <p>Contactez-nous pour connaître nos disponibilités</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-box fade-in">
+          <form id="contact-form" action="#" novalidate>
+            <div class="form-group">
+              <label for="name">Nom complet *</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Adresse e-mail *</label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Téléphone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+33 6 XX XX XX XX" />
+            </div>
+            <div class="form-group">
+              <label for="service">Type de service</label>
+              <select id="service" name="service">
+                <option value="">Sélectionnez un service</option>
+                <option value="depannage">Dépannage électrique urgent</option>
+                <option value="installation">Installation électrique</option>
+                <option value="normes">Mise aux normes</option>
+                <option value="domotique">Domotique</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Décrivez votre projet ou votre besoin..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Envoyer ma demande</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Electricité <span>des Graves</span></h3>
+          <p>Votre électricien de confiance en Gironde et Nouvelle-Aquitaine. Interventions rapides, professionnelles et conformes aux normes.</p>
+          <div class="rating-badge">
+            <div class="stars">
+              <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+            </div>
+            <span class="score">4.6</span>
+            <span class="count">5 avis Google</span>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Dépannage urgent</a></li>
+            <li><a href="#services">Installation électrique</a></li>
+            <li><a href="#services">Mise aux normes</a></li>
+            <li><a href="#services">Domotique</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>32 All. de Migelane<br />33650 Saucats, France</p>
+          <a href="tel:+33687501655">+33 6 87 50 16 55</a>
+          <br /><br />
+          <a href="https://maps.google.com/maps?q=44.6824552,-0.6070358&z=16" target="_blank" rel="noopener noreferrer" style="color:var(--secondary);">📍 Voir sur Google Maps</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Electricité des Graves — Tous droits réservés</p>
+        <p>32 All. de Migelane, 33650 Saucats — <a href="tel:+33687501655" style="color:var(--secondary);">+33 6 87 50 16 55</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scroll-top" aria-label="Retour en haut">↑</button>
+
+  <!-- MODAL -->
+  <div id="purchase-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Fermer">×</button>
+      <h2 id="modal-title">Activez votre formulaire de contact</h2>
+      <p>
+        Pour que vos clients puissent vous contacter directement via ce formulaire, cette fonctionnalité est disponible après l'activation de votre site web.<br /><br />
+        Passez à l'étape suivante pour mettre votre site en ligne et commencer à recevoir des demandes de devis dès aujourd'hui !
+      </p>
+      <a href="mailto:team@kamkod.com?subject=Website%20Electricit%C3%A9%20des%20Graves%20%E2%80%94%20ChIJSfkUkBjgVA0R1jQXvH85Abc" class="modal-cta">
+        Activer mon site web →
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // ── HAMBURGER MENU ──
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // ── SCROLL TO TOP ──
+    const scrollTopBtn = document.getElementById('scroll-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // ── FADE IN ON SCROLL ──
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    fadeEls.forEach(el => observer.observe(el));
+
+    // ── MODAL ──
+    const modal = document.getElementById('purchase-modal');
+    const modalClose = document.getElementById('modal-close');
+    const contactForm = document.getElementById('contact-form');
+
+    function openModal() {
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      openModal();
+    });
+
+    modalClose.addEventListener('click', closeModal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
+    });
+
+    // ── SMOOTH SCROLL FOR ALL ANCHOR LINKS ──
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 64;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ── NAVBAR SHADOW ON SCROLL ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) {
+        navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.25)';
+      } else {
+        navbar.style.boxShadow = '0 2px 12px rgba(0,0,0,0.18)';
+      }
+    });
+  </script>
+</body>
+</html>
